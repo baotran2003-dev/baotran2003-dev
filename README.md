@@ -1,23 +1,44 @@
-# Tran Vu Gia Bao
+## 🛠️ Tech Stack
 
-Full-Stack Developer focused on scalable backend systems, modern web applications, and AI-assisted development.
+💻 Java • C# • JavaScript • TypeScript  
 
-## Tech Stack
+⚙️ ASP.NET Core • Spring Boot • React • Next.js  
 
-💻 ASP.NET Core • Spring Boot • React • Next.js  
-🗄️ MySQL • MongoDB • Redis  
-⚙️ Docker • Git • CI/CD  
-☁️ AWS • Vercel  
+🗄️ MySQL • MongoDB • SQL Server • Redis  
 
-## Current Interests
+☁️ Docker • Git • CI/CD • AWS • Vercel  
 
-- Scalable backend architecture
-- Microservices
+🤖 AI-assisted Development
+
+
+---
+
+## 🎯 Current Focus
+
+- Scalable backend systems
+- RESTful APIs & Microservices
 - Cloud & DevOps
+- System Design
 - AI integrations
 
-## Connect With Me
 
-📧 baohse321@gmail.com  
-💼 LinkedIn: linkedin.com/in/baotran2003  
-🌐 Portfolio: portfolio-baohse321-gmailcoms-projects.vercel.app
+---
+
+## 💼 Experience
+
+### Backend Intern — FPT Software
+
+- Developed RESTful APIs for real-time notification systems using .NET and SignalR
+- Worked with concurrent client connections and message delivery
+- Collaborated in Agile development environment using Git and task tracking tools
+
+
+---
+
+## 🌐 Connect
+
+💼 [LinkedIn](https://www.linkedin.com/in/baotran2003/)  
+
+🌐 [Portfolio](https://portfolio-baohse321-gmailcoms-projects.vercel.app/)  
+
+📧 baohse321@gmail.com
